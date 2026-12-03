@@ -1,0 +1,283 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ООО «АРГУС ГРУПП» — складское хранение медицинского оборудования</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body {
+    font-family:'Segoe UI', Arial, sans-serif;
+    background:#f4f8fb; color:#20303c; line-height:1.6;
+  }
+  .wrap { max-width:1100px; margin:0 auto; padding:0 20px; }
+
+  /* ===== Шапка ===== */
+  header {
+    background:#ffffff; border-bottom:3px solid #0a7ea4;
+    box-shadow:0 2px 10px rgba(10,126,164,.08);
+  }
+  .header-inner {
+    display:flex; align-items:center; gap:18px; padding:16px 20px;
+    max-width:1100px; margin:0 auto;
+  }
+  .logo-box img, .logo-box svg { height:64px; display:block; }
+  .brand h1 { font-size:26px; color:#0a4d68; letter-spacing:1px; }
+  .brand p  { font-size:13px; color:#5b7a8c; }
+
+  /* ===== Шапка-баннер ===== */
+  .hero {
+    background:linear-gradient(135deg,#0a4d68 0%,#0a7ea4 60%,#0891b2 100%);
+    color:#fff; padding:52px 20px; text-align:center;
+  }
+  .hero h2 { font-size:32px; margin-bottom:12px; }
+  .hero p { max-width:720px; margin:0 auto; font-size:17px; opacity:.92; }
+  .hero .badge {
+    display:inline-block; margin-top:18px; padding:7px 18px;
+    border:1px solid rgba(255,255,255,.55); border-radius:30px;
+    font-size:14px; letter-spacing:.5px;
+  }
+
+  /* ===== Секции ===== */
+  section { padding:46px 20px; }
+  section h3 {
+    font-size:24px; color:#0a4d68; margin-bottom:20px;
+    padding-left:14px; border-left:5px solid #0a7ea4;
+  }
+  .about p { max-width:860px; font-size:16.5px; margin-bottom:14px; }
+  .about strong { color:#0a7ea4; }
+
+  /* Услуги */
+  .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; }
+  .service {
+    background:#fff; border-radius:12px; padding:20px 22px;
+    border-top:4px solid #0a7ea4; box-shadow:0 2px 8px rgba(0,0,0,.06);
+  }
+  .service h4 { color:#0a4d68; font-size:17px; margin-bottom:8px; }
+  .service p { font-size:14.5px; color:#41586a; }
+
+  /* ===== Фотогалерея ===== */
+  .gallery { display:flex; grid-template-columns:1fr 1fr; gap:20px; flex-wrap: wrap}
+  @media (max-width:700px){ .gallery{grid-template-columns:1fr;} }
+  .photo-card {
+    background:#fff; border-radius:12px; overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,.08); flex: 1 1 250px;
+  }
+  .photo-card .img-slot {
+    height:260px; width:100%; background:#dce9f1 center/cover no-repeat;
+  }
+  .photo-card figcaption {
+    padding:12px 16px; font-size:14px; color:#41586a; text-align:center;
+  }
+  .placeholder-inner {
+    height:100%; display:flex; flex-direction:column; align-items:center;
+    justify-content:center; color:#6a8fa3; font-size:15px; gap:8px;
+  }
+  .placeholder-inner::before {
+    content:"🛈"; font-size:30px;
+  }
+  .ph-name {
+    background:#0a7ea4; color:#fff; padding:4px 12px; border-radius:20px;
+    font-family:Consolas, monospace; font-size:13px;
+  }
+.player:fullscreen,
+.player:-webkit-full-screen {
+  background:#000;
+  display:flex; align-items:center; justify-content:center;
+}
+.player:fullscreen video,
+.player:-webkit-full-screen video {
+  width:auto; height:auto;
+  max-width:100%; max-height:100%;
+  object-fit:contain;
+}
+
+  /* ===== Контакты ===== */
+  .contacts { background:#ffffff; }
+  .contact-grid { display:grid; grid-template-columns:1fr 1.3fr; gap:26px; }
+  @media (max-width:800px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact-item {
+    background:#f4f8fb; border-radius:10px; padding:16px 18px; margin-bottom:14px;
+    border-left:4px solid #0891b2;
+  }
+  .contact-item b { display:block; color:#0a4d68; margin-bottom:4px; font-size:14px; }
+  .contact-item a { color:#0a7ea4; text-decoration:none; font-weight:600; }
+  .contact-item a:hover { text-decoration:underline; }
+  .map-frame {
+    border-radius:12px; overflow:hidden; box-shadow:0 2px 10px rgba(0,0,0,.1);
+    height:340px;
+  }
+  .map-frame iframe { width:100%; height:100%; border:0; }
+
+  footer {
+    background:#0a4d68; color:#cfe3ee; text-align:center; padding:22px 20px;
+    font-size:14px;
+  }
+  footer b { color:#fff; letter-spacing:1px; }
+</style>
+</head>
+<body>
+
+<!-- ================= ШАПКА ================= -->
+<header>
+  <div class="header-inner">
+    <div class="logo-box">
+      <img src="logo.png" alt="Логотип АРГУС ГРУПП">
+    </div>
+    <div class="brand">
+      <h1>ООО «АРГУС ГРУПП»</h1>
+      <p>Складские и логистические услуги для медицинского оборудования · с 2014 года</p>
+    </div>
+  </div>
+</header>
+
+<!-- ================= БАННЕР ================= -->
+<div class="hero">
+  <h2>Ответственное хранение медицинского оборудования</h2>
+  <p>Комплексные услуги: складское хранение, погрузочно-разгрузочные работы,
+     комплектация заказов любой сложности, переупаковка под маркетплейсы,
+     консалтинг и ведение проектов «под ключ», логистика.</p>
+  <span class="badge">На рынке с 2014 года · Москва, Митино</span>
+</div>
+
+<!-- ================= О КОМПАНИИ ================= -->
+<section class="about">
+  <div class="wrap" style="padding:0;">
+    <h3>О компании</h3>
+    <p><strong>ООО «АРГУС ГРУПП»</strong> основано в 2014 году и работает в области комплексных
+       складских услуг. Мы понимаем специфику медицинского оборудования: для него важны
+       аккуратная погрузка, чистые и сухие помещения, корректный температурный режим,
+       сохранность упаковки и точная комплектация перед отправкой.</p>
+    <p>Берём на себя весь цикл — от приёмки товара и размещения на стеллажах до
+       переупаковки, маркировки и подготовки отправлений для маркетплейсов.</p>
+  </div>
+</section>
+
+<!-- ================= УСЛУГИ ================= -->
+<section>
+  <div class="wrap" style="padding:0;">
+    <h3>Наши услуги</h3>
+    <div class="services">
+      <div class="service">
+        <h4>Складское хранение товара</h4>
+        <p>Ответственное хранение, в том числе чувствительного к условиям медицинского оборудования.</p>
+      </div>
+      <div class="service">
+        <h4>Погрузочно-разгрузочные работы</h4>
+        <p>Бережная приёмка и отгрузка, работа с крупногабаритным и хрупким оборудованием.</p>
+      </div>
+      <div class="service">
+        <h4>Комплектация заказов</h4>
+        <p>Комплектация заказов любой сложности: подбор, сборка, проверка перед отправкой.</p>
+      </div>
+      <div class="service">
+        <h4>Переупаковка и подготовка под маркетплейс</h4>
+        <p>Приведение товара к требованиям площадок: упаковка, маркировка, штрихкоды.</p>
+      </div>
+      <div class="service">
+        <h4>Консалтинг и проекты «под ключ»</h4>
+        <p>Услуги консалтинга и полное ведение проектов — от схемы работы до регламентов.</p>
+      </div>
+      <div class="service">
+        <h4>Логистические услуги</h4>
+        <p>Доставка и маршрутизация грузов, взаимодействие с транспортными компаниями.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= ФОТОГАЛЕРЕЯ ================= -->
+<section style="padding-top:0;">
+  <div class="wrap" style="padding:0;">
+    <h3>Наш склад и расположение</h3>
+    <div class="gallery">
+      <figure class="photo-card">
+        <div class="img-slot" style="height:420px; position:relative; overflow:hidden;">
+          <img src="warehouse.jpg" alt="Склад компании"
+               style="width:100%;height:100%;object-fit:cover;display:block;"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="placeholder-inner" style="display:none; height:420px; display:flex; align-items:center; justify-content:center;">
+            <span>Здесь появится фото склада</span>
+            <span class="ph-name">warehouse.jpg</span>
+          </div>
+        </div>
+        <figcaption>Складские помещения внутри</figcaption>
+      </figure>
+
+      <figure class="photo-card">
+        <div class="img-slot" style="height:420px; position:relative; overflow:hidden;">
+          <video src="video.mp4" poster="outside.jpg"
+                 autoplay muted loop playsinline
+                 style="width:100%;height:100%;object-fit:cover;display:block;"
+                 onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            Ваш браузер не поддерживает видео.
+          </video>
+          <div class="placeholder-inner" style="display:none; height:420px; display:flex; align-items:center; justify-content:center;">
+            <span>Не удалось загрузить видео</span>
+            <span class="ph-name">video.mp4</span>
+          </div>
+        </div>
+        <figcaption>Здание склада (видео)</figcaption>
+      </figure>
+
+
+<figure class="photo-card">
+        <div class="img-slot" style="height:420px; position:relative; overflow:hidden;">
+          <img src="outside.jpg" alt="Склад компании"
+               style="width:100%;height:100%;object-fit:cover;display:block;"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+          <div class="placeholder-inner" style="display:none; height:420px; display:flex; align-items:center; justify-content:center;">
+            <span>Здесь появится фото склада</span>
+            <span class="ph-name">warehouse.jpg</span>
+          </div>
+        </div>
+        <figcaption>Здание склада снаружи</figcaption>
+      </figure>
+
+
+
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ================= КОНТАКТЫ ================= -->
+<section class="contacts">
+  <div class="wrap" style="padding:0;">
+    <h3>Контакты</h3>
+    <div class="contact-grid">
+      <div>
+        <div class="contact-item">
+          <b>Адрес</b>
+          Коммунальная зона Красногорск-Митино, д. 4А стр. 1
+        </div>
+        <div class="contact-item">
+          <b>Телефон</b>
+          <a href="tel:+74950000000">+7 (916) 372-88-77</a>
+        </div>
+        <div class="contact-item">
+          <b>Электронная почта</b>
+          <a href="mailto:info@argus-grupp.ru">argus.grupp@yandex.ru</a>
+        </div>
+      </div>
+      <div>
+      <div class="map-frame">
+        <!-- Живая карта Яндекса с меткой по адресу -->
+        <iframe src="https://yandex.ru/map-widget/v1/?ll=37.349883%2C55.825876&pt=37.349883%2C55.825876%2Cpm2rdm&z=17"
+          allowfullscreen loading="lazy"
+          title="Карта: улица Генерала Белобородова, вл44/1, Москва"></iframe>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <b>ООО «АРГУС ГРУПП»</b><br>
+  © 2014–2026 · Складское хранение и логистика медицинского оборудования
+</footer>
+
+</body>
+</html>
